@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="https://www.thymeleaf.org/thymeleaf-extras-springsecurity6">
+<head><meta charset="UTF-8"><title>New product</title></head>
+<body>
+<h2>New Product (ADMIN only)</h2>
+<p sec:authorize="hasRole('ADMIN')">Bạn là ADMIN nên thấy trang này.</p>
+<a th:href="@{/}">Home</a>
+</body>
+</html>
